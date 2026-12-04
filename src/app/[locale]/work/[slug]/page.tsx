@@ -133,6 +133,15 @@ export default function Project({ params }: WorkParams) {
 					variant="display-strong-s">
 					{post.metadata.title}
 				</Heading>
+				{post.metadata.link && (
+					<Button
+						href={post.metadata.link}
+						variant="secondary"
+						size="s"
+						suffixIcon="arrowUpRight">
+						View on App Store
+					</Button>
+				)}
 			</Flex>
 			{post.metadata.images.length > 0 && (
 				<SmartImage
