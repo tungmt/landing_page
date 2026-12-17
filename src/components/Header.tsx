@@ -70,6 +70,10 @@ export const Header = () => {
     const t = useTranslations();
     const { person, home, about, blog, work, gallery } = renderContent(t);
 
+    if (pathname === '/games/matching-fruits') {
+        return null;
+    }
+
     return (
         <Flex style={{height: 'fit-content'}}
             className={styles.position}

@@ -16,6 +16,7 @@ const routes = {
     '/blog':    true,
     '/gallery': true,
     '/dont-jam/privacy-policy': true,
+    '/games/matching-fruits': true,
 }
 
 // Enable password protection on selected routes

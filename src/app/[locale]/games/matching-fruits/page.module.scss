@@ -1,0 +1,20 @@
+.game {
+    position: relative;
+    width: min(100%, 560px, calc(45vh - 23.625px));
+    width: min(100%, 560px, calc(45svh - 23.625px));
+    aspect-ratio: 9 / 16;
+    margin-bottom: 42px;
+    background: #e7d2ef;
+
+    iframe {
+        position: absolute;
+        width: 100%;
+        height: calc(100% + 42px);
+        border: 0;
+    }
+}
+
+.link {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}

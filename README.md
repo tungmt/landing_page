@@ -91,6 +91,19 @@ game's SDK, approve an unpublished app, resolve consent/network failures,
 or guarantee ad inventory. Google demo ads should still be used to verify
 the native integration independently.
 
+## Matching Fruits
+
+The playable page is `/games/matching-fruits`. It embeds the release HTML5
+bundle in `public/games/matching-fruits-build`; the game source is the sibling
+`matching_item` Defold project. The browser build saves progress locally in
+the browser. Ads and in-app purchases are not configured.
+
+To update the game, bundle the source project for HTML5 with Defold 1.14.2 or
+later, using the release variant and the `wasm-web` architecture. Replace the
+contents of `public/games/matching-fruits-build` with the generated bundle
+(including its `archive` directory), then test the page and its assets before
+deploying. The bundle is included so the website build does not need Defold.
+
 ## MDX rendering
 
 Use `next-mdx-remote` 6 or later. The renderer keeps version 6's default
