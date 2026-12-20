@@ -98,11 +98,12 @@ bundle in `public/games/matching-fruits-build`; the game source is the sibling
 `matching_item` Defold project. The browser build saves progress locally in
 the browser. Ads and in-app purchases are not configured.
 
-To update the game, bundle the source project for HTML5 with Defold 1.14.2 or
-later, using the release variant and the `wasm-web` architecture. Replace the
-contents of `public/games/matching-fruits-build` with the generated bundle
-(including its `archive` directory), then test the page and its assets before
-deploying. The bundle is included so the website build does not need Defold.
+To update the game, run `tools/build_web.sh` from the `matching_item` project.
+It runs the gameplay tests, bundles a release `wasm-web` build with the Bob
+tool included in Defold.app (1.14.2 or later), and replaces the contents of
+`public/games/matching-fruits-build` (including its `archive` directory). Test
+the page and its assets before deploying. The bundle is included so the
+website build does not need Defold.
 
 ## MDX rendering
 
