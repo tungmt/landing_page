@@ -91,9 +91,11 @@ game's SDK, approve an unpublished app, resolve consent/network failures,
 or guarantee ad inventory. Google demo ads should still be used to verify
 the native integration independently.
 
-## Matching Fruits
+## Matching Candy
 
-The playable page is `/games/matching-fruits`. It embeds the release HTML5
+The game is now titled **Matching Candy**, with twelve distinct candy items.
+The existing playable URL `/games/matching-fruits` and bundle directory are
+retained for compatibility. It embeds the release HTML5
 bundle in `public/games/matching-fruits-build`; the game source is the sibling
 `matching_item` Defold project. The browser build saves progress locally in
 the browser. Ads and in-app purchases are not configured.

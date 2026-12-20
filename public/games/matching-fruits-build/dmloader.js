@@ -1539,7 +1539,7 @@ Module["locateFile"] = function(path, scriptDirectory)
     // we need to replace it here with the correct project name.
     if (path == "dmengine.wasm" || path == "dmengine_release.wasm" || path == "dmengine_headless.wasm") {
         const session = GameStartup._session;
-        const engine = session && session.engine || EngineLoader.selectEngine("MatchingLeafs");
+        const engine = session && session.engine || EngineLoader.selectEngine("MatchingCandy");
         path = engine.wasm.url.substring(engine.wasm.url.lastIndexOf('/') + 1);
     }
     return scriptDirectory + path;
