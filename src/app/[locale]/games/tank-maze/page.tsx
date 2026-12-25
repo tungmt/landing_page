@@ -25,6 +25,7 @@ export default function TankMaze({ params: { locale } }: { params: { locale: str
                     Steer through the maze, destroy every enemy tank, and reach the opposite exit.
                     Use the circular joystick and FIRE button, and swap their sides to suit your hand.
                     Roads fit one, two, or three tanks side by side; steer sideways to switch lanes.
+                    Tanks fire straight ahead, and maps grow every five levels.
                     On desktop, you can also use WASD / arrows and Space.
                 </Text>
             </Flex>
