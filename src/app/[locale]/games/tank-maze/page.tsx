@@ -23,7 +23,8 @@ export default function TankMaze({ params: { locale } }: { params: { locale: str
                 <Heading as="h1" variant="display-strong-s">Tank Maze</Heading>
                 <Text onBackground="neutral-weak">
                     Steer through the maze, destroy every enemy tank, and reach the opposite exit.
-                    Drag to move and double tap to fire, or use WASD / arrows and Space.
+                    Use the circular joystick and FIRE button, and swap their sides to suit your hand.
+                    On desktop, you can also use WASD / arrows and Space.
                 </Text>
             </Flex>
             <div className={styles.game}>
